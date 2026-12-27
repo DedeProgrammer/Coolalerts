@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated:** This version is no longer maintained and may not be accessible or WCAG-compliant.
+
 ## CoolAlerts - README
 
 CoolAlerts is an open-source software that takes away the "paperwork" like accessibility and logic for alerts. Below is a small directory with explanations and examples.
