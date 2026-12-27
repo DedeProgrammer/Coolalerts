@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated:** This version is no longer maintained and may not be accessible or WCAG-compliant.
+
 # coolAlerts - introduction
 
 **By the way, you can use coolAlerts under the MIT licence**.
